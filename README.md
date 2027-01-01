@@ -2,6 +2,8 @@
 
 A local script and a short AI prompt that turn any ad or short video into timestamped contact sheets, so you can read the structure of the video in one look.
 
+![Video Teardown Sheet demo](docs/demo.gif)
+
 I use it to take apart ads and short-form videos before I write a single line of my own. Watching a 40 second video three times is slow and you still miss the cut that mattered. A sheet shows the hook frame, every scene change, and the pacing at a glance.
 
 ## What you get
